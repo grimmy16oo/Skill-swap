@@ -1,0 +1,98 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners with hands-on practice.",
+    "image": "https://i.postimg.cc/pX178w4v/Screenshot-From-2026-02-15-01-21-11.png",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational English sessions for non-native speakers.",
+    "image": "https://i.postimg.cc/J4tY1TnB/Screenshot-From-2026-02-15-01-20-54.png",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Yoga for Beginners",
+    "providerName": "Maya Patel",
+    "providerEmail": "maya@skillswap.com",
+    "price": 15,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Relaxing yoga sessions focused on flexibility, breathing, and mindfulness.",
+    "image": "https://i.postimg.cc/YqmNnTjB/Screenshot-From-2026-02-15-01-20-02.png",
+    "category": "Fitness"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Web Development Basics",
+    "providerName": "Derek Chen",
+    "providerEmail": "derek@skillswap.com",
+    "price": 25,
+    "rating": 4.7,
+    "slotsAvailable": 2,
+    "description": "Learn HTML, CSS, and basic JavaScript from scratch.",
+    "image": "https://i.postimg.cc/4NMLnzH3/Screenshot-From-2026-02-15-01-20-45.png",
+    "category": "Technology"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Photography Essentials",
+    "providerName": "Emily Brown",
+    "providerEmail": "emily@skillswap.com",
+    "price": 18,
+    "rating": 4.5,
+    "slotsAvailable": 6,
+    "description": "Master camera settings, lighting, and composition techniques.",
+    "image": "https://i.postimg.cc/bv036WCX/Screenshot-From-2026-02-15-01-20-34.png",
+    "category": "Creative"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Basic Cooking Skills",
+    "providerName": "Rahim Uddin",
+    "providerEmail": "rahim@skillswap.com",
+    "price": 12,
+    "rating": 4.4,
+    "slotsAvailable": 5,
+    "description": "Learn everyday cooking techniques and simple healthy recipes.",
+    "image": "https://i.postimg.cc/262TYvNJ/Screenshot-From-2026-02-15-01-20-17.png",
+    "category": "Lifestyle"
+  },
+  {
+    "skillId": 7,
+    "skillName": "Math Tutoring (High School)",
+    "providerName": "Nusrat Jahan",
+    "providerEmail": "nusrat@skillswap.com",
+    "price": 14,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "One-on-one math tutoring for algebra and geometry.",
+    "image": "https://i.postimg.cc/y6pnrFPg/Screenshot-From-2026-02-15-01-19-49.png",
+    "category": "Education"
+  },
+  {
+    "skillId": 8,
+    "skillName": "Graphic Design Basics",
+    "providerName": "Tanvir Ahmed",
+    "providerEmail": "tanvir@skillswap.com",
+    "price": 22,
+    "rating": 4.6,
+    "slotsAvailable": 4,
+    "description": "Learn design fundamentals using Canva and Figma.",
+    "image": "https://i.postimg.cc/Jh8QBK19/Screenshot-From-2026-02-15-01-19-41.png",
+    "category": "Design"
+  }
+]
