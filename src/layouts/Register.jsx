@@ -1,24 +1,34 @@
 import React, { use } from 'react'
-import { Link } from 'react-router'
+import { Link, useNavigate } from 'react-router'
 import { AuthContext } from '../provider/AuthProvider'
 import Navbar from '../components/Navbar'
 
 function Register() {
 
-  const {user,createUser,setUser} = use(AuthContext)
+  const {user,createUser,setUser,updateUser} = use(AuthContext)
+  const navigate = useNavigate()
 
-  const handleRegister = (e) => {
+  const handleRegister = (e) => { 
     e.preventDefault();
     const form = e.target;
     const name = form.name.value;
+    const photourl = form.photourl.value
     const email = form.email.value;
     const password = form.password.value;
 
     createUser(email,password)
     .then((result) => {
-        console.log(result)
+        // console.log(result)
         alert("Succesfully registered")
-        setUser(user)
+        updateUser({displayName:name, photoURL:photourl})
+        .then(() => {
+            setUser({...user,displayName:name, photoURL:photourl})
+            navigate('/')
+        })
+        .catch((error) =>{
+          console.log(error)
+          setUser(user)
+        })
     })
     .catch((error) => alert(error.message))
   }
@@ -37,6 +47,8 @@ function Register() {
                 <fieldset className="fieldset">
                   <label className="label">Name</label>
                   <input type="text" name='name' className="input" placeholder="Name" />
+                  <label className="label">Photo URL</label>
+                  <input type="text" name='photourl' className="input" placeholder="photourl" />
                   <label className="label">Email</label>
                   <input type="email" name='email' className="input" placeholder="Email" />
                   <label className="label">Password</label>
